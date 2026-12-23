@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://harz.dev/blog</id>
-    <title>Navigating Blocks and Chains Blog</title>
+    <title>Navigating Blocks, Proofs, and Agents Blog</title>
     <updated>2026-09-24T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://harz.dev/blog"/>
-    <subtitle>Navigating Blocks and Chains Blog</subtitle>
+    <subtitle>Navigating Blocks, Proofs, and Agents Blog</subtitle>
     <icon>https://harz.dev/img/favicon.ico</icon>
     <entry>
         <title type="html"><![CDATA[No Pakt, No Signature]]></title>
