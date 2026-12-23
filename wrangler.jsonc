@@ -1,0 +1,8 @@
+{
+  "name": "harz-dev",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": "./build",
+    "not_found_handling": "404-page"
+  }
+}

@@ -48,6 +48,7 @@
       "minimatch": ">=10.2.1"
     }
   },
+  "packageManager": "pnpm@9.15.9",
   "engines": {
     "node": ">=20.0"
   }
