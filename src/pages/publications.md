@@ -4,6 +4,10 @@ title: Publications
 
 # Publications
 
+Full citation record on [Google Scholar](https://scholar.google.com/citations?user=s6Km5yQAAAAJ) (2,250+ citations, h-index 10).
+
+[BOB: The Hybrid L2](https://www.gobob.xyz), Alexei Zamyatin, Dominik Harz, whitepaper, 2024.
+
 [PhD Thesis: Security and Efficiency of Collateral in Decentralized Finance](https://raw.githubusercontent.com/nud3l/nud3l.github.io/master/publications/dominik_harz_phd_thesis.pdf), Dominik Harz, PhD thesis, Imperial College London, 2022.
 
 [SoK: Decentralized Finance (DeFi)](https://arxiv.org/pdf/2101.08778.pdf), Sam Werner, Daniel Perez, Lewis Gudgeon, Ariah Klages-Mundt, Dominik Harz, William J. Knottenbelt, pre-print, 2021.
@@ -28,6 +32,10 @@ title: Publications
 
 [Trust and verifiable computation for smart contracts in permissionless blockchains](http://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1111933&dswid=-143), Dominik Harz, MSc thesis project, KTH Stockholm, 2017.
 # Talks
+
+[Combining Bitcoin and Ethereum via Hybrid L2s](https://cfp.ducttape.events/ethpragueconf2025/talk/7QNJKT/), Dominik Harz, ETHPrague, Prague, 2025.
+
+[Decentralised Chains vs. Centralised Front-Ends (Panel)](https://cfp.ducttape.events/ethpragueconf2025/talk/A37MK8/), Dominik Harz, Patrick McCorry, dcbuilder.eth, Krzysztof Urbański, Tess Rinearson, ETHPrague, Prague, 2025.
 
 [Balance: Dynamic Adjustment of Cryptocurrency Deposits](https://youtu.be/TkVP7eOTxes), Dominik Harz, ACM CCS, London, 2019.
 
