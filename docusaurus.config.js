@@ -195,6 +195,7 @@ module.exports = async function createConfigAsync() {
       'docusaurus-plugin-goatcounter',
       './plugins/llms-txt.js',
     ],
+    clientModules: ['./src/clientModules/katexLoader.ts'],
     themeConfig:
       /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
       ({
@@ -264,14 +265,5 @@ module.exports = async function createConfigAsync() {
           code: 'harz_dev',
         },
       }),
-    stylesheets: [
-      {
-        href: 'https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css',
-        type: 'text/css',
-        integrity:
-          'sha384-GvrOXuhMATgEsSwCs4smOFZETtY0GPSDNNnoGn0vu99EC3Wrt47LNJi6nHM4A8za',
-        crossorigin: 'anonymous',
-      },
-    ],
   };
 };
