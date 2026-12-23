@@ -28,7 +28,11 @@ module.exports = async function createConfigAsync() {
     deploymentBranch: 'gh-pages', // Branch that GitHub pages will deploy from.
 
     onBrokenLinks: 'warn',
-    onBrokenMarkdownLinks: 'warn',
+    markdown: {
+      hooks: {
+        onBrokenMarkdownLinks: 'warn',
+      },
+    },
 
     // Even if you don't use internalization, you can use this field to set useful
     // metadata like html lang. For example, if your site is Chinese, you may want
@@ -46,12 +50,19 @@ module.exports = async function createConfigAsync() {
           docs: false,
           blog: {
             showReadingTime: true,
+            onUntruncatedBlogPosts: 'ignore',
             editUrl:
-              'https://github.com/nud3l/nud3l.github.io/',
+              'https://github.com/nud3l/nud3l.github.io/tree/master/',
             blogSidebarTitle: 'All posts',
             blogSidebarCount: 'ALL',
             remarkPlugins: [math],
             rehypePlugins: [katex],
+          },
+          sitemap: {
+            lastmod: 'date',
+            changefreq: 'weekly',
+            priority: 0.7,
+            ignorePatterns: ['/blog/tags/**'],
           },
           theme: {
             customCss: './src/css/custom.css',
@@ -69,6 +80,116 @@ module.exports = async function createConfigAsync() {
           title: 'LLMs.txt',
         },
       },
+      {
+        tagName: 'link',
+        attributes: {
+          rel: 'me',
+          href: 'https://github.com/nud3l',
+        },
+      },
+      {
+        tagName: 'link',
+        attributes: {
+          rel: 'me',
+          href: 'https://x.com/dom60808',
+        },
+      },
+      {
+        tagName: 'link',
+        attributes: {
+          rel: 'me',
+          href: 'https://www.linkedin.com/in/dominik-harz',
+        },
+      },
+      {
+        tagName: 'link',
+        attributes: {
+          rel: 'me',
+          href: 'https://scholar.google.com/citations?user=s6Km5yQAAAAJ',
+        },
+      },
+      {
+        tagName: 'script',
+        attributes: {
+          type: 'application/ld+json',
+        },
+        innerHTML: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'Person',
+              '@id': 'https://harz.dev/#person',
+              name: 'Dominik Harz',
+              alternateName: ['Dom Harz', 'nud3l'],
+              url: 'https://harz.dev',
+              image: 'https://github.com/nud3l.png',
+              jobTitle: 'Co-Founder & CTO',
+              description:
+                'Computer scientist, systems engineer, and Co-Founder & CTO of Distributed Crafts (Pakt, BOB, Interlay). PhD from Imperial College London focusing on AI agent security, formal verification, and distributed systems.',
+              worksFor: {
+                '@type': 'Organization',
+                name: 'Distributed Crafts',
+                url: 'https://www.distributedcrafts.xyz',
+              },
+              alumniOf: [
+                {
+                  '@type': 'CollegeOrUniversity',
+                  name: 'Imperial College London',
+                  url: 'https://www.imperial.ac.uk',
+                },
+                {
+                  '@type': 'CollegeOrUniversity',
+                  name: 'KTH Royal Institute of Technology',
+                  url: 'https://www.kth.se',
+                },
+              ],
+              knowsAbout: [
+                'AI Agent Security',
+                'Formal Verification',
+                'Distributed Systems',
+                'Zero-Knowledge Proofs',
+                'Trusted Execution Environments',
+                'Decentralized Finance',
+                'Bitcoin Layer 2',
+              ],
+              sameAs: [
+                'https://scholar.google.com/citations?user=s6Km5yQAAAAJ',
+                'https://github.com/nud3l',
+                'https://www.linkedin.com/in/dominik-harz',
+                'https://x.com/dom60808',
+                'https://stackexchange.com/users/9738481/dominik-harz',
+                'https://usepakt.ai',
+                'https://gobob.xyz',
+                'https://www.distributedcrafts.xyz',
+              ],
+            },
+            {
+              '@type': 'WebSite',
+              '@id': 'https://harz.dev/#website',
+              url: 'https://harz.dev',
+              name: 'Navigating Blocks, Proofs, and Agents',
+              description:
+                'Adversarial Systems, Formal Verification, and Agentic AI Security by Dominik Harz.',
+              publisher: {
+                '@id': 'https://harz.dev/#person',
+              },
+              inLanguage: 'en',
+            },
+            {
+              '@type': 'ProfilePage',
+              '@id': 'https://harz.dev/#profile',
+              url: 'https://harz.dev/',
+              name: 'Dominik Harz',
+              isPartOf: {
+                '@id': 'https://harz.dev/#website',
+              },
+              mainEntity: {
+                '@id': 'https://harz.dev/#person',
+              },
+            },
+          ],
+        }),
+      },
     ],
     plugins: [
       'docusaurus-plugin-goatcounter',
@@ -77,8 +198,12 @@ module.exports = async function createConfigAsync() {
     themeConfig:
       /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
       ({
-        // Replace with your project's social card
-        image: 'img/header.jpg',
+        image: 'img/social-card.jpg',
+        metadata: [
+          {name: 'author', content: 'Dominik Harz'},
+          {name: 'twitter:creator', content: '@dom60808'},
+          {property: 'og:type', content: 'website'},
+        ],
         navbar: {
           title: 'Home',
           items: [

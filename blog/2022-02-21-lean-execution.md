@@ -1,6 +1,7 @@
 ---
 slug: lean-execution
 title: "Lean Execution: How to Stay Focused"
+description: "Three practical questions to stay focused on high-leverage product work while scaling a technical startup."
 tags: [agile, lean, execution, startup, product, engineering]
 authors: dom
 ---

@@ -1,6 +1,7 @@
 ---
 slug: pakt
 title: "No Pakt, No Signature"
+description: "Why prompts fail as boundaries for trading agents, and how Pakt enforces non-custodial agent policies using zkVM STARK proofs verified inside AWS Nitro enclaves."
 tags: [ai, bitcoin, defi, agents, onchain]
 authors: dom
 ---
