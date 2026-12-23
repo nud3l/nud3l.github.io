@@ -59,8 +59,20 @@ module.exports = async function createConfigAsync() {
         }),
       ],
     ],
+    headTags: [
+      {
+        tagName: 'link',
+        attributes: {
+          rel: 'alternate',
+          type: 'text/plain',
+          href: '/llms.txt',
+          title: 'LLMs.txt',
+        },
+      },
+    ],
     plugins: [
-      'docusaurus-plugin-goatcounter'
+      'docusaurus-plugin-goatcounter',
+      './plugins/llms-txt.js',
     ],
     themeConfig:
       /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
