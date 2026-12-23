@@ -11,8 +11,8 @@ module.exports = async function createConfigAsync() {
   const katex = (await import('rehype-katex')).default;
 
   return {
-    title: 'Navigating Blocks and Chains',
-    tagline: 'A Personal Perspective on the Web3 Space',
+    title: 'Navigating Blocks, Proofs, and Agents',
+    tagline: 'Adversarial Systems, Formal Verification, and Agentic AI Security',
     favicon: 'img/favicon.ico',
 
     // Set the production url of your site here
@@ -89,12 +89,20 @@ module.exports = async function createConfigAsync() {
               title: 'Contact',
               items: [
                 {
-                  label: 'Twitter',
+                  label: 'X',
                   href: 'https://x.com/dom60808',
                 },
                 {
                   label: 'GitHub',
                   href: 'https://github.com/nud3l',
+                },
+                {
+                  label: 'LinkedIn',
+                  href: 'https://www.linkedin.com/in/dominik-harz',
+                },
+                {
+                  label: 'Google Scholar',
+                  href: 'https://scholar.google.com/citations?user=s6Km5yQAAAAJ',
                 },
                 {
                   label: 'StackExchange',
