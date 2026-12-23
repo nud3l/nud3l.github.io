@@ -1,6 +1,7 @@
 ---
 slug: ai-agents-onchain
 title: "Personal Finance Agents: Guardrails Onchain, Not in the Prompt"
+description: "Why AI finance agents need deterministic onchain and cryptographic guardrails rather than prompt instructions or LLM-based guardrails."
 tags: [ai, bitcoin, defi, agents, onchain]
 authors: dom
 ---

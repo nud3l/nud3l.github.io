@@ -1,6 +1,7 @@
 ---
 slug: "rust-verification"
 title: "Verifying Rust: Exploring Verification Options for Substrate"
+description: "Hands-on evaluation of formal verification tools integrated with the Rust toolchain (Prusti, Kani, and others) for verifying Substrate blockchain runtimes."
 tags: [blockchain, security, software-engineering, rust]
 authors: dom
 ---

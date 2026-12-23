@@ -1,6 +1,7 @@
 ---
 slug: maker-collateral-attack
-title:  "Stealing All of Maker's Collateral"
+title: "Stealing All of Maker's Collateral"
+description: "How flash loans could have been used to seize MakerDAO governance and drain $700M in collateral without holding MKR, and the governance delay fix."
 tags: [DeFi, MakerDAO, Security, Flashloans]
 authors: dom
 ---

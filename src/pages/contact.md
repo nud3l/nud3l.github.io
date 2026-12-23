@@ -1,5 +1,6 @@
 ---
 title: Contact
+description: Contact Dominik Harz regarding AI agent security, formal verification, distributed systems, public speaking, or technical collaborations.
 ---
 
 # Contact
