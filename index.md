@@ -1,4 +1,4 @@
-# Home
+# Dominik Harz
 
 Source: https://harz.dev/
 

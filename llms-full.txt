@@ -5,7 +5,7 @@ Index: https://harz.dev/llms.txt
 
 ---
 
-## Page: Home
+## Page: Dominik Harz
 URL: https://harz.dev/
 
 ## About Me
