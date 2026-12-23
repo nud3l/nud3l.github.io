@@ -11,7 +11,7 @@ module.exports = async function createConfigAsync() {
   const katex = (await import('rehype-katex')).default;
 
   return {
-    title: 'Navigating Blocks and Chains',
+    title: 'Navigating Blocks, Proofs, and Agents',
     tagline: 'Adversarial Systems, Formal Verification, and Agentic AI Security',
     favicon: 'img/favicon.ico',
 
